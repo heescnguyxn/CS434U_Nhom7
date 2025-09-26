@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý Hóa đơn - Nha khoa Tú Đợi</title>
+  <link rel="stylesheet" href="g1.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Nha khoa Tú Đợi</h1>
+    <nav>
+    <a href="nguoidung.html">Trang Chủ</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="benhnhan.html">Bệnh nhân</a>
+      <a href="datlich.html">Lịch hẹn</a>
+      <a href="hoadon.html" class="active">Hóa đơn</a>
+      <a href="vattu.html">Vật tư</a>
+      <a href="dangnhap.html">Người dùng</a>
+
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="dashboard">
+    <h2>💳 Quản lý Hóa đơn</h2>
+
+    <!-- Nút thêm -->
+    <div class="action-bar">
+      <button class="btn-add">➕ Thêm hóa đơn</button>
+    </div>
+
+    <!-- Bảng hóa đơn -->
+    <div class="table-container">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Số HĐ</th>
+            <th>Bệnh nhân</th>
+            <th>Dịch vụ</th>
+            <th>Ngày lập</th>
+            <th>Tổng tiền</th>
+            <th>Trạng thái</th>
+            <th>Hành động</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HD001</td>
+            <td>Nguyễn Văn A</td>
+            <td>Trám răng</td>
+            <td>2025-09-15</td>
+            <td>1,200,000 ₫</td>
+            <td><span class="status paid">Đã thanh toán</span></td>
+            <td>
+              <button class="btn-edit">✏️</button>
+              <button class="btn-delete">🗑️</button>
+            </td>
+          </tr>
+          <tr>
+            <td>HD002</td>
+            <td>Trần Thị B</td>
+            <td>Niềng răng</td>
+            <td>2025-09-18</td>
+            <td>15,000,000 ₫</td>
+            <td><span class="status unpaid">Chưa thanh toán</span></td>
+            <td>
+              <button class="btn-edit">✏️</button>
+              <button class="btn-delete">🗑️</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

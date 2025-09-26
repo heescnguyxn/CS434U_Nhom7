@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý Bệnh nhân - Nha khoa Tú Đợi</title>
+  <link rel="stylesheet" href="g1.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Nha khoa Tú Đợi</h1>
+    <nav>
+        <a href="nguoidung.html">Trang Chủ</a>
+      <a href="giaodien.html">Dashboard</a>
+      <a href="benhnhan.html" class="active">Bệnh nhân</a>
+      <a href="datlich.html">Lịch hẹn</a>
+      <a href="hoadon.html">Hóa đơn</a>
+      <a href="vattu.html">Vật tư</a>
+      <a href="dangnhap.html">Người dùng</a>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="dashboard">
+    <h2>👩‍⚕️ Quản lý bệnh nhân</h2>
+
+    <!-- Nút thêm -->
+    <div class="action-bar">
+      <button class="btn-add">➕ Thêm bệnh nhân</button>
+    </div>
+
+    <!-- Bảng danh sách -->
+    <div class="table-container">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Họ tên</th>
+            <th>Giới tính</th>
+            <th>Ngày sinh</th>
+            <th>Điện thoại</th>
+            <th>Dịch vụ</th>
+            <th>Bác sĩ</th>
+            <th>Trạng thái</th>
+            <th>Hành động</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Nguyễn Văn A</td>
+            <td>Nam</td>
+            <td>1995-04-12</td>
+            <td>0901234567</td>
+            <td>Trám răng</td>
+            <td>BS. Minh</td>
+            <td><span class="status done">Hoàn thành</span></td>
+            <td>
+              <button class="btn-edit">✏️</button>
+              <button class="btn-delete">🗑️</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Trần Thị B</td>
+            <td>Nữ</td>
+            <td>2000-09-30</td>
+            <td>0912345678</td>
+            <td>Niềng răng</td>
+            <td>BS. Lan</td>
+            <td><span class="status pending">Đang điều trị</span></td>
+            <td>
+              <button class="btn-edit">✏️</button>
+              <button class="btn-delete">🗑️</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

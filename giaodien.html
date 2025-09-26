@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Nha khoa Tú Đợi</title>
+  <link rel="stylesheet" href="g1.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Nha khoa Tú Đợi</h1>
+    <nav>
+      <a href="nguoidung.html">Trang Chủ</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="benhnhan.html">Bệnh nhân</a>
+      <a href="datlich.html">Lịch hẹn</a>
+      <a href="hoadon.html">Hóa đơn</a>
+      <a href="vattu.html">Vật tư</a>
+      <a href="dangnhap.html">Đăng Nhập</a>
+    </nav>
+  </header>
+
+  <main class="dashboard">
+    <h2>📊 Thống kê tổng quan</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Bệnh nhân tháng này</h3>
+        <p>120</p>
+      </div>
+      <div class="card">
+        <h3>Lịch hẹn hôm nay</h3>
+        <p>18</p>
+      </div>
+      <div class="card">
+        <h3>Doanh thu</h3>
+        <p>250,000,000 ₫</p>
+      </div>
+      <div class="card">
+        <h3>Vật tư sắp hết</h3>
+        <p>5</p>
+      </div>
+    </div>
+
+    <section class="charts">
+      <div class="chart-box">
+        <h3>Doanh thu 6 tháng gần nhất</h3>
+        <canvas id="revenueChart"></canvas>
+      </div>
+      <div class="chart-box">
+        <h3>Số lượng lịch hẹn theo dịch vụ</h3>
+        <canvas id="serviceChart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    // Biểu đồ doanh thu
+    const ctx1 = document.getElementById('revenueChart').getContext('2d');
+    new Chart(ctx1, {
+      type: 'line',
+      data: {
+        labels: ['Th1','Th2','Th3','Th4','Th5','Th6'],
+        datasets: [{
+          label: 'Doanh thu (triệu ₫)',
+          data: [120, 150, 180, 200, 250, 220],
+          borderColor: 'blue',
+          backgroundColor: 'lightblue',
+          fill: true
+        }]
+      }
+    });
+
+    // Biểu đồ dịch vụ
+    const ctx2 = document.getElementById('serviceChart').getContext('2d');
+    new Chart(ctx2, {
+      type: 'bar',
+      data: {
+        labels: ['Trám răng','Niềng răng','Nhổ răng','Implant'],
+        datasets: [{
+          label: 'Số lượng lịch hẹn',
+          data: [30, 20, 15, 10],
+          backgroundColor: ['#4CAF50','#2196F3','#FFC107','#F44336']
+        }]
+      }
+    });
+  </script>
+</body>
+</html>
