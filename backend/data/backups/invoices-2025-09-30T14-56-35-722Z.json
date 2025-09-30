@@ -1,0 +1,20 @@
+[
+  {
+    "id": "HD001",
+    "patientName": "Nguyễn Văn A",
+    "service": "Trám răng",
+    "date": "2025-09-15",
+    "amount": 1200000,
+    "status": "Đã thanh toán",
+    "createdAt": "2025-09-15T08:00:00.000Z"
+  },
+  {
+    "id": "HD002",
+    "patientName": "Trần Thị B",
+    "service": "Niềng răng",
+    "date": "2025-09-18",
+    "amount": 15000000,
+    "status": "Chưa thanh toán",
+    "createdAt": "2025-09-18T10:30:00.000Z"
+  }
+]

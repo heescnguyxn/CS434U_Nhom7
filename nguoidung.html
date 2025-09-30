@@ -3,50 +3,197 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nha Khoa Tú Đợi - Trang Bệnh Nhân</title>
+  <title>🦷 Nha Khoa Tú Đợi - Nụ Cười Tự Tin</title>
   <link rel="stylesheet" href="g1.css">
+  <link rel="stylesheet" href="enhanced-effects.css">
+  <link rel="stylesheet" href="modern-homepage.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
-  <!-- Thanh menu -->
-  <header>
-    <nav class="navbar">
-      <div class="logo">Nha Khoa Tú Đợi</div>
-      <ul class="menu">
-        <li><a href="#">Trang Chủ</a></li>
-        <li><a href="#">Giới Thiệu</a></li>
-        <li><a href="#">Dịch Vụ</a></li>
-        <li><a href="#">Bảng Giá</a></li>
-        <li><a href="#">Tin Tức</a></li>
-        <li><a href="#">Tư Vấn</a></li>
-        <li><a href="#">Liên Hệ</a></li>
-        <li><a href="#">Đánh Giá</a></li>
-      </ul>
-      <a href="datlich.html" class="btn-book"><i class="fa-solid fa-calendar-plus"></i> Đặt Lịch Hẹn</a>
-      </a>
-      <a href="dangnhap.html" class="btn-login">
-        <i class="fa-solid fa-user"></i> Đăng nhập
-      </a>
+<body class="homepage">
+  <!-- Navigation -->
+  <header class="modern-header">
+    <nav class="modern-navbar">
+      <div class="navbar-brand">
+        <div class="brand-icon">🦷</div>
+        <div class="brand-text">
+          <span class="brand-name">Nha Khoa</span>
+          <span class="brand-subtitle">Tú Đợi</span>
+        </div>
+      </div>
+      
+      <div class="navbar-menu">
+        <a href="#home" class="nav-link active">
+          <i class="fas fa-home"></i>
+          <span>Trang Chủ</span>
+        </a>
+        <a href="#about" class="nav-link">
+          <i class="fas fa-info-circle"></i>
+          <span>Giới Thiệu</span>
+        </a>
+        <a href="#services" class="nav-link">
+          <i class="fas fa-tooth"></i>
+          <span>Dịch Vụ</span>
+        </a>
+        <a href="#pricing" class="nav-link">
+          <i class="fas fa-tags"></i>
+          <span>Bảng Giá</span>
+        </a>
+        <a href="#news" class="nav-link">
+          <i class="fas fa-newspaper"></i>
+          <span>Tin Tức</span>
+        </a>
+        <a href="#contact" class="nav-link">
+          <i class="fas fa-phone"></i>
+          <span>Liên Hệ</span>
+        </a>
+      </div>
+      
+      <div class="navbar-actions">
+        <a href="datlich.html" class="btn-primary">
+          <i class="fas fa-calendar-plus"></i>
+          Đặt Lịch Hẹn
+        </a>
+        <a href="dangnhap.html" class="btn-secondary">
+          <i class="fas fa-user-circle"></i>
+          Đăng Nhập
+        </a>
+      </div>
     </nav>
   </header>
 
-  <!-- Banner -->
-  <section class="banner">
-    <img src="https://www.lazadental.com/img_data/images/8836b8869543241d7d52.jpg" alt="Banner Nha Khoa">
-    <div class="banner-text">
-      <h1>Hè tỏa nắng - Cười tỏa sáng</h1>
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-star"></i>
+          <span>Chất lượng hàng đầu</span>
+        </div>
+        <h1 class="hero-title">
+          Nụ Cười <span class="highlight">Tự Tin</span><br>
+          Sức Khỏe <span class="highlight">Hoàn Hảo</span>
+        </h1>
+        <p class="hero-description">
+          Trải nghiệm dịch vụ nha khoa hiện đại với công nghệ tiên tiến và đội ngũ bác sĩ chuyên nghiệp. 
+          Chúng tôi cam kết mang đến cho bạn nụ cười rạng rỡ và sức khỏe răng miệng tốt nhất.
+        </p>
+        <div class="hero-actions">
+          <a href="datlich.html" class="btn-hero-primary">
+            <i class="fas fa-calendar-plus"></i>
+            Đặt Lịch Ngay
+          </a>
+          <a href="#services" class="btn-hero-secondary">
+            <i class="fas fa-play"></i>
+            Xem Dịch Vụ
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number">5000+</div>
+            <div class="stat-label">Khách Hàng</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Năm Kinh Nghiệm</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Hài Lòng</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Nha khoa hiện đại">
+          <div class="floating-cards">
+            <div class="floating-card card-1">
+              <i class="fas fa-shield-alt"></i>
+              <span>An Toàn 100%</span>
+            </div>
+            <div class="floating-card card-2">
+              <i class="fas fa-medal"></i>
+              <span>Chất Lượng Cao</span>
+            </div>
+            <div class="floating-card card-3">
+              <i class="fas fa-clock"></i>
+              <span>24/7 Hỗ Trợ</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Dịch vụ -->
-  <section class="services">
-    <h2>DỊCH VỤ TẠI NHA KHOA TÚ ĐỢI</h2>
-    <p>Hệ thống nha khoa Tú Đợi đã đầu tư mạnh vào thiết bị hiện đại để mang đến dịch vụ tốt nhất cho khách hàng.</p>
+  <!-- Services Section -->
+  <section id="services" class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fas fa-tooth"></i>
+          <span>Dịch vụ chuyên nghiệp</span>
+        </div>
+        <h2 class="section-title">Dịch Vụ Nha Khoa Toàn Diện</h2>
+        <p class="section-description">
+          Chúng tôi cung cấp đầy đủ các dịch vụ nha khoa từ cơ bản đến cao cấp với công nghệ hiện đại nhất
+        </p>
+      </div>
 
-    <div class="service-grid">
-      <div class="service-card">
-        <i class="fa-solid fa-tooth"></i>
-        <h3>Mặt Dán Sứ Veneer</h3>
-        <p>Giải pháp phục hình thẩm mỹ cho nụ cười tươi sáng.</p>
+      <div class="services-grid">
+        <div class="service-card premium">
+          <div class="service-icon">
+            <i class="fas fa-gem"></i>
+          </div>
+          <h3>Mặt Dán Sứ Veneer</h3>
+          <p>Giải pháp thẩm mỹ hoàn hảo cho nụ cười rạng rỡ, bền đẹp theo thời gian.</p>
+          <div class="service-features">
+            <div class="feature">✓ Thẩm mỹ cao</div>
+            <div class="feature">✓ Bền 15-20 năm</div>
+            <div class="feature">✓ Không đau</div>
+          </div>
+          <a href="#" class="service-link">Tìm hiểu thêm <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-teeth"></i>
+          </div>
+          <h3>Niềng Răng Thẩm Mỹ</h3>
+          <p>Chỉnh nha hiện đại với nhiều lựa chọn từ niềng kim loại đến trong suốt.</p>
+          <div class="service-features">
+            <div class="feature">✓ Nhiều lựa chọn</div>
+            <div class="feature">✓ Hiệu quả cao</div>
+            <div class="feature">✓ Thoải mái</div>
+          </div>
+          <a href="#" class="service-link">Tìm hiểu thêm <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-tooth"></i>
+          </div>
+          <h3>Cấy Ghép Implant</h3>
+          <p>Phục hồi răng mất hoàn toàn với công nghệ cấy ghép tiên tiến nhất.</p>
+          <div class="service-features">
+            <div class="feature">✓ Như răng thật</div>
+            <div class="feature">✓ Bền vĩnh viễn</div>
+            <div class="feature">✓ An toàn</div>
+          </div>
+          <a href="#" class="service-link">Tìm hiểu thêm <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-sparkles"></i>
+          </div>
+          <h3>Bọc Răng Sứ Thẩm Mỹ</h3>
+          <p>Phục hình răng đẹp tự nhiên với công nghệ sứ cao cấp.</p>
+          <div class="service-features">
+            <div class="feature">✓ Màu sắc tự nhiên</div>
+            <div class="feature">✓ Độ bền cao</div>
+            <div class="feature">✓ Biocompatible</div>
+          </div>
+          <a href="#" class="service-link">Tìm hiểu thêm <i class="fas fa-arrow-right"></i></a>
         <a href="#">Chi Tiết →</a>
       </div>
 
@@ -57,20 +204,158 @@
         <a href="#">Chi Tiết →</a>
       </div>
 
-      <div class="service-card">
-        <i class="fa-solid fa-syringe"></i>
-        <h3>Cấy Ghép Implant</h3>
-        <p>Phục hồi răng đã mất bằng công nghệ Implant tiên tiến.</p>
-        <a href="#">Chi Tiết →</a>
-      </div>
-
-      <div class="service-card">
-        <i class="fa-solid fa-tooth"></i>
-        <h3>Bọc Răng Sứ Thẩm Mỹ</h3>
-        <p>Răng sứ cao cấp giúp cải thiện thẩm mỹ nụ cười.</p>
-        <a href="#">Chi Tiết →</a>
+        </div>
       </div>
     </div>
   </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-choose-us">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Tại Sao Chọn Nha Khoa Tú Đợi?</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">
+            <i class="fas fa-user-md"></i>
+          </div>
+          <h4>Đội Ngũ Chuyên Gia</h4>
+          <p>Bác sĩ giàu kinh nghiệm, được đào tạo chuyên sâu</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <i class="fas fa-microscope"></i>
+          </div>
+          <h4>Công Nghệ Hiện Đại</h4>
+          <p>Trang thiết bị y tế tiên tiến, nhập khẩu từ Châu Âu</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h4>Dịch Vụ Tận Tâm</h4>
+          <p>Chăm sóc khách hàng chu đáo, tư vấn miễn phí</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <h4>Đảm Bảo Chất Lượng</h4>
+          <p>Bảo hành dài hạn, cam kết hiệu quả điều trị</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Bạn Đã Sẵn Sàng Cho Nụ Cười Hoàn Hảo?</h2>
+        <p>Đặt lịch hẹn ngay hôm nay để được tư vấn miễn phí và trải nghiệm dịch vụ tốt nhất</p>
+        <div class="cta-actions">
+          <a href="datlich.html" class="btn-cta-primary">
+            <i class="fas fa-calendar-check"></i>
+            Đặt Lịch Ngay
+          </a>
+          <a href="tel:+84123456789" class="btn-cta-secondary">
+            <i class="fas fa-phone"></i>
+            Gọi Tư Vấn: 0123.456.789
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-brand">
+            <div class="brand-icon">🦷</div>
+            <div class="brand-text">
+              <span class="brand-name">Nha Khoa Tú Đợi</span>
+              <span class="brand-subtitle">Nụ cười tự tin</span>
+            </div>
+          </div>
+          <p>Hệ thống nha khoa uy tín hàng đầu với 15+ năm kinh nghiệm</p>
+        </div>
+        <div class="footer-section">
+          <h4>Dịch Vụ</h4>
+          <ul>
+            <li><a href="#">Niềng răng</a></li>
+            <li><a href="#">Implant</a></li>
+            <li><a href="#">Bọc răng sứ</a></li>
+            <li><a href="#">Tẩy trắng răng</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Liên Hệ</h4>
+          <div class="contact-info">
+            <p><i class="fas fa-map-marker-alt"></i> 123 Đường ABC, Quận 1, TP.HCM</p>
+            <p><i class="fas fa-phone"></i> 0123.456.789</p>
+            <p><i class="fas fa-envelope"></i> info@nhakhatuoi.com</p>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Giờ Làm Việc</h4>
+          <div class="working-hours">
+            <p>Thứ 2 - Thứ 6: 8:00 - 20:00</p>
+            <p>Thứ 7: 8:00 - 17:00</p>
+            <p>Chủ nhật: 8:00 - 12:00</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Nha Khoa Tú Đợi. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/startup.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/form-utils.js"></script>
+  <script src="js/patients.js"></script>
+  <script src="js/enhanced-effects.js"></script>
+  <script src="js/snow-effect.js"></script>
+  
+  <script>
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Add active class to navigation on scroll
+    window.addEventListener('scroll', () => {
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav-link');
+      
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        if (pageYOffset >= sectionTop - 60) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
 </body>
 </html>

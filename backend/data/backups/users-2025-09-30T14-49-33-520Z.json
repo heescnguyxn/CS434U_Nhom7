@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "fullName": "Admin System",
+    "email": "admin@nhakhoa.com",
+    "username": "admin",
+    "password": "admin123",
+    "role": "admin",
+    "phone": "0901234567",
+    "isActive": true,
+    "createdAt": "2025-09-30T14:11:08.793Z"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "fullName": "Nguyễn Văn A",
+    "gender": "Nam",
+    "dateOfBirth": "1995-04-12",
+    "phone": "0901234567",
+    "email": "vana@email.com",
+    "address": "Hà Nội",
+    "service": "Trám răng",
+    "doctor": "BS. Minh",
+    "status": "Hoàn thành",
+    "createdAt": "2025-09-15T08:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "fullName": "Trần Thị B",
+    "gender": "Nữ",
+    "dateOfBirth": "2000-09-30",
+    "phone": "0912345678",
+    "email": "thib@email.com",
+    "address": "TP.HCM",
+    "service": "Niềng răng",
+    "doctor": "BS. Lan",
+    "status": "Đang điều trị",
+    "createdAt": "2025-09-18T10:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "fullName": "Nguyễn Test",
+    "gender": "Nam",
+    "dateOfBirth": "1990-01-01",
+    "phone": "0987654321",
+    "email": "test@email.com",
+    "address": "TP.HCM",
+    "service": "Trám răng",
+    "doctor": "BS. Test",
+    "status": "Chờ khám",
+    "createdAt": "2025-09-30T14:19:38.977Z"
+  }
+]

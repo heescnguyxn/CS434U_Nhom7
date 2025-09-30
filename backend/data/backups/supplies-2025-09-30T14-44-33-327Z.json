@@ -1,0 +1,29 @@
+[
+  {
+    "id": "VT001",
+    "name": "Găng tay y tế",
+    "quantity": 120,
+    "unit": "Hộp",
+    "status": "Đủ",
+    "minStock": 20,
+    "createdAt": "2025-09-30T14:11:08.793Z"
+  },
+  {
+    "id": "VT002",
+    "name": "Khẩu trang",
+    "quantity": 30,
+    "unit": "Hộp",
+    "status": "Sắp hết",
+    "minStock": 50,
+    "createdAt": "2025-09-30T14:11:08.793Z"
+  },
+  {
+    "id": "VT003",
+    "name": "Thuốc gây tê",
+    "quantity": 5,
+    "unit": "Ống",
+    "status": "Hết hàng",
+    "minStock": 10,
+    "createdAt": "2025-09-30T14:11:08.793Z"
+  }
+]
